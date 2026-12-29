@@ -1,6 +1,6 @@
 {
   "name": "toy-marketplace-server-side",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Backend API server for Baby's Toy Out marketplace",
   "main": "index.js",
   "engines": {
@@ -9,7 +9,8 @@
   "scripts": {
     "start": "node index.js",
     "dev": "nodemon index.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "seed": "node scripts/seed.js",
+    "test": "node --test tests/*.test.js"
   },
   "keywords": [],
   "author": "",
@@ -18,9 +19,14 @@
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
-    "mongodb": "^8.0.0"
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jose": "^6.3.1",
+    "mongodb": "^8.0.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "nodemon": "^3.1.15"
+    "nodemon": "^3.1.15",
+    "supertest": "^7.3.2"
   }
 }
